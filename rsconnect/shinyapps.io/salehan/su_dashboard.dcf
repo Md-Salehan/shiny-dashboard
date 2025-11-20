@@ -1,0 +1,10 @@
+name: su_dashboard
+title:
+username: salehan
+account: salehan
+server: shinyapps.io
+hostUrl: https://api.shinyapps.io/v1
+appId: 13165677
+bundleId: 9291435
+url: https://salehan.shinyapps.io/su_dashboard/
+version: 1
